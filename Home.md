@@ -107,6 +107,9 @@ The list of rules is available in extension's folder **MasterFiles**, file
 * First rule modified to include PLC artifacts  ==> Still KO   
 * InstallScripts enhanced to get the Assessmen Model refreshed out-of-the-box  ==> Works fine   
 
+## Version 1.0.4 Release Notes  
+* Fixed the file PL1CUSTCastMetrics.xml  ==> But still no hit for METRIC Name="Number of Database access inside loops - DBREAD" ==> rule KO
+
 ## Version 1.1.0 Release Notes  (planned)  
 * Two more rules, to increase the coverage of database and file access inside loops   
 
