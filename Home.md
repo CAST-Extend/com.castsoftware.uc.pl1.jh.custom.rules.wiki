@@ -105,7 +105,7 @@ The list of rules is available in extension's folder **MasterFiles**, file
 
 ## Version 1.0.3 Release Notes  
 * First rule modified to include PLC artifacts  ==> Still KO   
-* InstallScripts enhanced to get the Assessmen Model model refreshed out-of-the-box  ==> Works fine   
+* InstallScripts enhanced to get the Assessmen Model refreshed out-of-the-box  ==> Works fine   
 
 ## Version 1.1.0 Release Notes  (planned)  
 * Two more rules, to increase the coverage of database and file access inside loops   
