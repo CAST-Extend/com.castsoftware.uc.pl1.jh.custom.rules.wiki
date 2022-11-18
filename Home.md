@@ -95,5 +95,18 @@ The list of rules is available in extension's folder **MasterFiles**, file
 
 ## Version 1.0.0 Release Notes  
 * Initial release, with first rule        
-* Developed and tested on AIP v8.3.47   
+* Developed and tested on AIP v8.3.47 
+
+## Version 1.0.1 Release Notes
+* Internal release  
+  
+## Version 1.0.2 Release Notes    
+* Internal release
+
+## Version 1.0.3 Release Notes  
+* First rule modified to include PLC artifacts  
+* InstallScripts enhanced to get the Assessmen Model model refreshed out-of-the-box  
+
+## Version 1.1.0 Release Notes  (planned)  
+* Two more rules, to increase the coverage of database and file access inside loops   
 
