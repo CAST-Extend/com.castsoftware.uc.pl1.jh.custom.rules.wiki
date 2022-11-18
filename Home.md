@@ -110,6 +110,9 @@ The list of rules is available in extension's folder **MasterFiles**, file
 ## Version 1.0.4 Release Notes  
 * Fixed the file PL1CUSTCastMetrics.xml  ==> But still no hit for METRIC Name="Number of Database access inside loops - DBREAD" ==> rule KO
 
+## Version 1.0.5 Release Notes  
+* Fixed the regexp for END of EMBEDDED metric inside the file PL1CUSTCastMetrics.xml   
+
 ## Version 1.1.0 Release Notes  (planned)  
 * Two more rules, to increase the coverage of database and file access inside loops   
 
