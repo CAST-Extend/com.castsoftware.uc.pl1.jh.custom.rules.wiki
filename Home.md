@@ -113,6 +113,12 @@ The list of rules is available in extension's folder **MasterFiles**, file
 ## Version 1.0.5 Release Notes  
 * Fixed the regexp for END of EMBEDDED metric inside the file PL1CUSTCastMetrics.xml   
 
+## Version 1.0.6 Release Notes  
+* Fixed issue in Metric Tree : wrong total procedure (was correct in Master Files, but not in AdgConfigData XML file)
+
+## Version 1.0.7 Release Notes  
+* Fixed the associated value : now integer, to report the nuber of violation occurences in the artifact in violation   
+
 ## Version 1.1.0 Release Notes  (planned)  
 * Two more rules, to increase the coverage of database and file access inside loops   
 
