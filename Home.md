@@ -119,7 +119,7 @@ The list of rules is available in extension's folder **MasterFiles**, file
 ## Version 1.0.7 Release Notes  
 * Fixed the associated value in metric tree: now integer, to report the number of violation occurences in the artifact in violation   
 
-## Version 1.1.0 Release Notes
+## Version 1.1.1 Release Notes
 * Two more rules, to increase the coverage of database and file access inside loops   
-* Test OK for second rule, false negative for the third rule...  
+* Tested OK for the 3 rules   
 
