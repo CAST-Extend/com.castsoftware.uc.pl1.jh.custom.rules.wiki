@@ -67,8 +67,8 @@ MAv2 will add specific properties to objects, when count of pattern > 0.
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:
-MAv2 log    
-DSS_HISTORY : snaspshot local computation
+MAv2 log : sample name `MA_PackPL1_PLI;PLC-20221120-185932.castlog`   
+DSS_HISTORY table : snapshot local computation
 
 
 <a name="expect"></a>
@@ -117,8 +117,9 @@ The list of rules is available in extension's folder **MasterFiles**, file
 * Fixed issue in Metric Tree : wrong total procedure (was correct in Master Files, but not in AdgConfigData XML file)
 
 ## Version 1.0.7 Release Notes  
-* Fixed the associated value : now integer, to report the nuber of violation occurences in the artifact in violation   
+* Fixed the associated value in metric tree: now integer, to report the number of violation occurences in the artifact in violation   
 
-## Version 1.1.0 Release Notes  (planned)  
+## Version 1.1.0 Release Notes
 * Two more rules, to increase the coverage of database and file access inside loops   
+* Test OK for second rule, false negative for the third rule...  
 
