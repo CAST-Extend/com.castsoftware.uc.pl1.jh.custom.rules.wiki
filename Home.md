@@ -77,8 +77,13 @@ New quality rules will be computed and integrated in the AIP Dashboards.
 
 <a name="rules"></a>
 ## List of quality rules
-The list of rules is available in extension's folder **MasterFiles**, file 
+The following rules are computed by this extension:   
 
+| 66068       | Efficiency - Expensive Calls in Loops                                                         | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 7001000     | PLI-JH: Avoid accessing the database within loops - DBREAD                                    |
+| 7001002     | PLI-JH: Avoid accessing the database within loops - FILEREAD-SET1                             |
+| 7001004     | PLI-JH: Avoid accessing the database within loops - FILEREAD-SET2                             |
 
 <a name="KnownIssues"></a>
 # Known issues
@@ -88,7 +93,9 @@ The list of rules is available in extension's folder **MasterFiles**, file
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- properties set by MAv2 : move to SDK-based extension would be a plus, especially for violation bookmark   
+- properties set by MAv2 : EMBEDDED END tag stops at the first occurence of END pattern found after the VALUE pattern   
+- properties set by MAv2 : bookmark at the artifects level, not at the line level      
+- move to SDK-based extension would be a plus, especially for violation bookmarks : could set primary and secondary bookmarks. However it requires to parse the code line by line...     
 
 <a name="RNs"></a>
 # Release Notes
