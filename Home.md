@@ -31,7 +31,7 @@ In other cases, this extension has no purpose and should not be deployed.
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 to 8.3.47, and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.3 to 8.3.49, and will be also in future versions.
 It relies on MAv2.
 
 <a name="SupportedDBMS"></a>
@@ -85,6 +85,18 @@ The following rules are computed by this extension:
 | 7001002     | PLI-JH: Avoid accessing the database within loops - FILEREAD-SET1                             |
 | 7001004     | PLI-JH: Avoid accessing the database within loops - FILEREAD-SET2                             |
 
+| 61018       | Efficiency - Memory, Network and Disk Space Management                                        | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 7001006     | PLI-JH: Identify function candidates (procedure with OUT parameter only)                      |
+| 7001008     | PLI-JH: Identify function candidates (procedure with IN-OUT parameter)                        |
+
+| 61008       | Documentation - Automated Documentation                                                       | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 7001010     | PLI-JH: Comment Style: Check that all parameters are properly documented                      |
+| 7001012     | PLI-JH: Comment Style: Check that beginning and end of comment section are on an empty line   |
+| 7001014     | PLI-JH: Comment Style: PASS section should be before RETURN section                           |
+| 7001016     | PLI-JH: Comment Style: Check standard for PASS and RETURN sections                            |
+
 <a name="KnownIssues"></a>
 # Known issues
 
@@ -94,7 +106,7 @@ The following rules are computed by this extension:
 # Limitations and potential enhancements
 
 - properties set by MAv2 : EMBEDDED END tag stops at the first occurence of END pattern found after the VALUE pattern   
-- properties set by MAv2 : bookmark at the artifects level, not at the line level      
+- properties set by MAv2 : bookmark at the artifacts level, not at the line level      
 - move to SDK-based extension would be a plus, especially for violation bookmarks : could set primary and secondary bookmarks. However it requires to parse the code line by line...     
 
 <a name="RNs"></a>
@@ -130,3 +142,6 @@ The following rules are computed by this extension:
 * Two more rules, to increase the coverage of database and file access inside loops   
 * Tested OK for the 3 rules   
 
+## Version 1.2.0 Release Notes
+* 6 more rules, dedicated to comment block checks
+* Tested KO for the scope.   WIP
