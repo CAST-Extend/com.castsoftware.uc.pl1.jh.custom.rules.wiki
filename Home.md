@@ -144,4 +144,7 @@ The following rules are computed by this extension:
 
 ## Version 1.2.0 Release Notes
 * 6 more rules, dedicated to comment block checks
-* Tested KO for the scope.   WIP
+* Tested KO for the scope.
+
+## Version 1.2.5 Release Notes
+* First 1.2.x validated release
